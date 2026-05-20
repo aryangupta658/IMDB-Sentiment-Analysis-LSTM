@@ -1,0 +1,115 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+}
+
+.container {
+    width: 100%;
+    max-width: 850px;
+    padding: 20px;
+}
+
+.card {
+    background: #ffffff;
+    color: #222222;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 10px;
+    color: #1f2937;
+}
+
+.subtitle {
+    text-align: center;
+    color: #666666;
+    margin-bottom: 30px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #333333;
+}
+
+textarea {
+    width: 100%;
+    padding: 15px;
+    font-size: 16px;
+    border: 2px solid #dddddd;
+    border-radius: 12px;
+    resize: none;
+    outline: none;
+    margin-bottom: 20px;
+}
+
+textarea:focus {
+    border-color: #2563eb;
+}
+
+button {
+    padding: 14px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+.result-box {
+    margin-top: 30px;
+    padding: 25px;
+    border-radius: 14px;
+    background: #f3f4f6;
+    text-align: center;
+}
+
+.result-box h2 {
+    margin-bottom: 15px;
+    color: #111827;
+}
+
+.positive {
+    font-size: 28px;
+    font-weight: bold;
+    color: #16a34a;
+}
+
+.negative {
+    font-size: 28px;
+    font-weight: bold;
+    color: #dc2626;
+}
+
+.confidence {
+    margin-top: 10px;
+    font-size: 18px;
+    color: #374151;
+}

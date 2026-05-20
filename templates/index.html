@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Movie Sentiment Analysis</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="container">
+        <div class="card">
+            <h1>Movie Review Sentiment Analysis</h1>
+            <p class="subtitle">Analyze whether a movie review is positive or negative using LSTM</p>
+
+            <form method="POST">
+                <label for="review">Enter Movie Review</label>
+
+                <textarea 
+                    name="review" 
+                    id="review" 
+                    rows="8" 
+                    placeholder="Type your movie review here..."
+                    required>{{ review_text }}</textarea>
+
+                <button type="submit">Predict Sentiment</button>
+            </form>
+
+            {% if prediction %}
+                <div class="result-box">
+                    <h2>Prediction Result</h2>
+
+                    {% if prediction == "Positive" %}
+                        <p class="positive">Positive Review</p>
+                    {% else %}
+                        <p class="negative">Negative Review</p>
+                    {% endif %}
+
+                    <p class="confidence">Confidence: {{ confidence }}%</p>
+                </div>
+            {% endif %}
+        </div>
+    </div>
+
+</body>
+</html> 
