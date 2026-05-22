@@ -1,4 +1,4 @@
-# 🎬 Movie Review Sentiment Analysis System
+# 🎬 IMDB Movie Review Sentiment Analysis using LSTM
 
 ![Python](https://img.shields.io/badge/Python-3.10-blue)
 ![Flask](https://img.shields.io/badge/Flask-Web%20Framework-black)
@@ -11,24 +11,25 @@
 
 ## 📌 Project Overview
 
-**Movie Review Sentiment Analysis System** is a Flask-based deep learning web application that predicts whether a movie review is **Positive** or **Negative**.
+**IMDB Movie Review Sentiment Analysis using LSTM** is a Flask-based deep learning web application that predicts whether a movie review is **Positive** or **Negative**.
 
-The project uses an **LSTM-based deep learning model** trained for sentiment classification. Users can enter a movie review into the web dashboard, submit it, and instantly receive the predicted sentiment along with the model confidence score.
+The project uses an **LSTM neural network model** trained on movie review text data. Users can enter a movie review into the web interface, submit it, and instantly receive the predicted sentiment along with the model confidence score.
 
-This project demonstrates how Natural Language Processing, deep learning, and Flask can be combined to build a real-time text classification web application.
+This project demonstrates how **Natural Language Processing**, **Deep Learning**, and **Flask** can be combined to create a real-time sentiment analysis web application.
 
 ---
 
 ## ✨ Features
 
 ✅ Flask-based deep learning web application  
-✅ Movie review sentiment prediction  
-✅ Predicts Positive or Negative review  
+✅ Predicts movie review sentiment  
+✅ Classifies reviews as Positive or Negative  
 ✅ Uses LSTM model for text classification  
 ✅ Clean and professional user interface  
-✅ Accepts custom movie review text input  
+✅ Accepts custom movie review input  
 ✅ Displays prediction result clearly  
 ✅ Shows confidence percentage  
+✅ Tokenizer and max length files integrated  
 ✅ Runs successfully on localhost  
 ✅ Beginner-friendly project structure
 
@@ -38,9 +39,9 @@ This project demonstrates how Natural Language Processing, deep learning, and Fl
 
 This project uses an **LSTM model** for sentiment analysis.
 
-LSTM stands for **Long Short-Term Memory**, which is a type of Recurrent Neural Network designed to work well with sequential data such as text. It helps the model understand the context and meaning of words in a movie review.
+**LSTM** stands for **Long Short-Term Memory**, a type of Recurrent Neural Network that is useful for sequence-based data like text. It helps the model understand word order, context, and sentiment patterns in movie reviews.
 
-The trained model is loaded inside the Flask application and used to predict whether the review expresses a positive or negative sentiment.
+The model was trained on movie review data and later integrated into a Flask web application for real-time prediction.
 
 ---
 
@@ -58,13 +59,10 @@ A beautiful movie with strong performances and a very touching story. I would de
 
 ## 📤 Output
 
-The system predicts:
+The system predicts one of the following outputs:
 
-```txt
-Positive Review
-or
-Negative Review
-```
+✅ **Positive Review**  
+❌ **Negative Review**
 
 It also displays the model confidence percentage.
 
@@ -79,30 +77,32 @@ Confidence: 99.06%
 
 ## 🛠️ Tech Stack
 
-| Technology                  | Purpose                                   |
-| --------------------------- | ----------------------------------------- |
-| Python                      | Programming language                      |
-| Flask                       | Backend web framework                     |
-| HTML                        | Web page structure                        |
-| CSS                         | Styling and layout                        |
-| TensorFlow                  | Deep learning framework                   |
-| Keras                       | LSTM model building/loading               |
-| NumPy                       | Numerical processing                      |
-| Pickle                      | Loading tokenizer and preprocessing files |
-| Natural Language Processing | Text sentiment classification             |
-| GitHub                      | Version control and repository hosting    |
+| Technology | Purpose                                   |
+| ---------- | ----------------------------------------- |
+| Python     | Programming language                      |
+| Flask      | Backend web framework                     |
+| HTML       | Web page structure                        |
+| CSS        | Styling and layout                        |
+| TensorFlow | Deep learning framework                   |
+| Keras      | LSTM model building/loading               |
+| NumPy      | Numerical processing                      |
+| Pickle     | Loading tokenizer and max length          |
+| NLP        | Text preprocessing and sentiment analysis |
+| GitHub     | Version control and repository hosting    |
 
 ---
 
 ## 📁 Project Structure
 
 ```bash
-Text-Summary/
+IMDB-Sentiment-Analysis-LSTM/
+│
+├── imdb_lstm_model/
 │
 ├── screenshots/
 │   ├── home.png
-│   ├── result1.png
-│   └── result2.png
+│   ├── positive.png
+│   └── negative.png
 │
 ├── static/
 │   └── style.css
@@ -111,6 +111,8 @@ Text-Summary/
 │   └── index.html
 │
 ├── app.py
+├── imdb_lstm_model.keras
+├── imdb-lstm.ipynb
 ├── model.weights.h5
 ├── tokenizer.pkl
 ├── max_length.pkl
@@ -149,13 +151,13 @@ Follow these steps to run the project locally on your system.
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/aryanheree/Text-Summary.git
+git clone https://github.com/aryanheree/IMDB-Sentiment-Analysis-LSTM.git
 ```
 
 ### 2️⃣ Move into the Project Folder
 
 ```bash
-cd Text-Summary
+cd IMDB-Sentiment-Analysis-LSTM
 ```
 
 ### 3️⃣ Create a Virtual Environment
@@ -254,9 +256,9 @@ Confidence: 99.27%
 
 ## 📊 Dataset
 
-This project is based on a movie review sentiment dataset.
+This project is based on an IMDB movie review sentiment dataset.
 
-The dataset contains movie reviews labeled as positive or negative. The model learns patterns from the review text and predicts sentiment based on words, phrases, and context.
+The dataset contains movie reviews labeled as either positive or negative. The model learns sentiment patterns from review text and predicts whether a new review expresses a positive or negative opinion.
 
 Sentiment classes:
 
@@ -270,22 +272,23 @@ Negative
 ## 📊 Project Workflow
 
 ```bash
-1. Load movie review dataset
+1. Load IMDB movie review dataset
 2. Clean and preprocess review text
 3. Tokenize text data
 4. Convert text into padded sequences
 5. Build LSTM deep learning model
 6. Train model on sentiment data
 7. Evaluate model performance
-8. Save trained model
-9. Save tokenizer and max length files
-10. Build Flask web application
-11. Create HTML and CSS dashboard
-12. Accept movie review input from user
-13. Preprocess user input text
-14. Predict sentiment using trained LSTM model
-15. Display sentiment result and confidence score
-16. Push complete project to GitHub
+8. Save trained model weights
+9. Save tokenizer using Pickle
+10. Save max sequence length using Pickle
+11. Build Flask web application
+12. Create HTML and CSS dashboard
+13. Accept movie review input from user
+14. Preprocess user input text
+15. Predict sentiment using trained LSTM model
+16. Display sentiment result and confidence score
+17. Push complete project to GitHub
 ```
 
 ---
@@ -293,12 +296,12 @@ Negative
 ## 🔮 Future Improvements
 
 🚀 Deploy the project on Render or Hugging Face Spaces  
-🚀 Add more advanced NLP models like BERT  
+🚀 Add advanced NLP models like BERT  
+🚀 Add neutral sentiment classification  
 🚀 Add sentiment probability visualization  
-🚀 Add review history  
+🚀 Add review history feature  
 🚀 Add support for longer reviews  
-🚀 Add neutral sentiment class  
-🚀 Improve UI responsiveness  
+🚀 Improve mobile responsiveness  
 🚀 Add downloadable prediction report  
 🚀 Add database support for storing reviews
 
@@ -308,7 +311,7 @@ Negative
 
 This project is created for **educational and learning purposes only**.
 
-The prediction result is generated using a deep learning model and may not always be perfect. Sentiment prediction depends on text quality, language style, sarcasm, context, and model training data.
+The prediction result is generated using a deep learning model and may not always be perfect. Sentiment prediction can be affected by sarcasm, context, writing style, slang, and model training data.
 
 ---
 
@@ -325,6 +328,7 @@ GitHub: [aryanheree](https://github.com/aryanheree)
 ✅ Project Completed  
 ✅ LSTM Model Trained  
 ✅ Tokenizer Saved  
+✅ Max Length Saved  
 ✅ Flask Dashboard Created  
 ✅ Movie Review Input Added  
 ✅ Prediction Result Displayed  
