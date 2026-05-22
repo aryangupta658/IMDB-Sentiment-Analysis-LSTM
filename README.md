@@ -132,13 +132,13 @@ Text-Summary/
 
 ### ✅ Positive Review Prediction
 
-![Positive Review Prediction](screenshots/result1.png)
+![Positive Review Prediction](screenshots/positive.png)
 
 ---
 
 ### ❌ Negative Review Prediction
 
-![Negative Review Prediction](screenshots/result2.png)
+![Negative Review Prediction](screenshots/negative.png)
 
 ---
 
