@@ -31,7 +31,8 @@ This project demonstrates how **Natural Language Processing**, **Deep Learning**
 ✅ Shows confidence percentage  
 ✅ Tokenizer and max length files integrated  
 ✅ Runs successfully on localhost  
-✅ Beginner-friendly project structure
+✅ Beginner-friendly project structure  
+✅ Ready for portfolio presentation
 
 ---
 
@@ -128,19 +129,19 @@ IMDB-Sentiment-Analysis-LSTM/
 
 ### 🏠 Home Page
 
-![Home Page](screenshots/home.png)
+![Home Page](./screenshots/home.png)
 
 ---
 
 ### ✅ Positive Review Prediction
 
-![Positive Review Prediction](screenshots/positive.png)
+![Positive Review Prediction](./screenshots/positive.png)
 
 ---
 
 ### ❌ Negative Review Prediction
 
-![Negative Review Prediction](screenshots/negative.png)
+![Negative Review Prediction](./screenshots/negative.png)
 
 ---
 
@@ -151,7 +152,7 @@ Follow these steps to run the project locally on your system.
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/aryanheree/IMDB-Sentiment-Analysis-LSTM.git
+git clone https://github.com/aryangupta658/IMDB-Sentiment-Analysis-LSTM.git
 ```
 
 ### 2️⃣ Move into the Project Folder
@@ -239,6 +240,8 @@ Positive Review
 Confidence: 99.06%
 ```
 
+---
+
 ### Example 2: Negative Review
 
 ```txt
@@ -293,6 +296,20 @@ Negative
 
 ---
 
+## 🚀 Deployment Status
+
+This project is currently **not deployed**.
+
+It is running successfully on **localhost** using Flask.
+
+Local URL:
+
+```bash
+http://127.0.0.1:5000/
+```
+
+---
+
 ## 🔮 Future Improvements
 
 🚀 Deploy the project on Render or Hugging Face Spaces  
@@ -319,7 +336,7 @@ The prediction result is generated using a deep learning model and may not alway
 
 **Aryan Gupta**
 
-GitHub: [aryanheree](https://github.com/aryanheree)
+GitHub: [aryangupta658](https://github.com/aryangupta658)
 
 ---
 
@@ -335,7 +352,8 @@ GitHub: [aryanheree](https://github.com/aryanheree)
 ✅ Confidence Score Displayed  
 ✅ Screenshots Added  
 ✅ Running Successfully on Localhost  
-✅ Ready for GitHub
+✅ Ready for GitHub  
+✅ Ready for Portfolio
 
 ---
 
